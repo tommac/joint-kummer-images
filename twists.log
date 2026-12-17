@@ -1,0 +1,8 @@
+Nonzero [N_p/23]P witnesses (point index to (p,Q)) {0: (367, (297, 210)), 1: (367, (7, 100))}
+Cutoff 10000000 with p congruent to -1 modulo 92
+m = 23 eligible 15133 neither, first only, second only, both [13773, 691, 642, 27]
+Pass counts 718 669 joint 27
+Limiting proportions times sample size 657.957 each and 28.607 joint
+m = 529 eligible 649 neither, first only, second only, both [647, 1, 1, 0]
+Pass counts 1 1 joint 0
+Limiting proportions times sample size 1.227 each and 0.002 joint

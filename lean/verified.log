@@ -1,0 +1,17 @@
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [1069/1070] Built RankCount (765ms)
+Build completed successfully (1070 jobs).
+'RankCount.fixed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankCount.pass_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankCount.fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankCount.aggregate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankCount.cyclic_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankCount.unique_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankCount.rank_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankCount.twist_product' depends on axioms: [propext]
+'RankCount.central_cocycle' depends on axioms: [propext]
+'RankCount.matrix_units' depends on axioms: [propext, Quot.sound]
+'RankCount.full_evaluation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankCount.ratio_cardinality' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RankCount
+Build, axiom audit and kernel replay completed.

@@ -1,0 +1,15 @@
+{
+  "checks": [
+    {
+      "run": "twists.py",
+      "timeout_seconds": 60
+    },
+    {
+      "run": "local.py",
+      "timeout_seconds": 60
+    }
+  ],
+  "lean": [
+    "lean"
+  ]
+}
